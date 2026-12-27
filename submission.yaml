@@ -1,0 +1,5 @@
+name: precious-plan-verify
+model_api: google-cloud/gemini-3.8-flash
+serve: python3 {src}/serve.py
+env:
+  LOG_LEVEL: "info"
